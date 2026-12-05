@@ -41,12 +41,19 @@ If the user hasn't said which category it is, ask. Don't assume.
 
 ## 3. Write the file
 
-- Write the solution to the resolved path (create it, or overwrite if the user is updating an existing solution).
-- If the target already exists and this isn't an explicit update, tell the user it exists and confirm before overwriting.
+**The file contents must be EXACTLY what the user pasted. Never deviate from it.**
+
+- Do NOT rewrite, refactor, "fix", optimize, rename, re-comment, or clean up the code — not even a bug. The pasted code is the deliverable as-is. Copy it in character-for-character.
+- The ONLY change permitted is indentation/tabbing: fix inconsistent or broken indentation so the file parses, and strip any leading indentation the paste carried (e.g. code pasted already indented one level). Whitespace only — never touch the actual tokens, logic, comments, or blank-line structure.
+- Keep everything else the user included: commented-out code, scratch notes, debug prints, example arrays, dead branches. If they pasted it, it goes in the file.
+- Do not add imports, type hints, docstrings, or headers that weren't in the paste.
+- If you think the code is wrong, you may say so in chat after submitting — but the file still contains their exact code unless they ask you to change it.
+
+Write the solution to the resolved path (create it, or overwrite if the user is updating an existing solution). If the target already exists and this isn't an explicit update, tell the user it exists and confirm before overwriting.
 
 ## 4. Commit and push to main
 
-Run from the repo root (`/Users/devesh/Desktop/Coding/leetcodeExponent`):
+Run from the repo root (`/Users/devesh/Developer/leetcodeExponent`):
 
 ```bash
 git add <the file>
